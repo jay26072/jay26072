@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jay Patel</h1>
 <h3 align="center">A passionate Full Stack Web Developer</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/2131993/screenshots/4948736/media/421d4ed2f3d23c73d64d20963f61f422.gif"
-
 <div align="center">
 
 ![Profile Views](https://badgen.net/badge/Profile%20Views/1312/00d9ff?icon=github&labelColor=555555)
