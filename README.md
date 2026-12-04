@@ -2,7 +2,9 @@
 <h3 align="center">A passionate Full Stack Web Developer</h3>
 <div align="center">
 
-![Profile Views](https://badgen.net/badge/Profile%20Views/1312/00d9ff?icon=github&labelColor=555555)
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=jay26072&label=Profile%20Views&color=00d9ff&style=flat)
 
 </div>
 
@@ -22,6 +24,7 @@
   <a href="https://jquery.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jquery/default.svg" width="52" height="52" alt="jQuery" style="margin: 0 14px;" /></a>
   <a href="https://getbootstrap.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/bootstrap/default.svg" width="52" height="52" alt="Bootstrap" style="margin: 0 14px;" /></a>
   <a href="https://chakra-ui.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/chakra-ui/default.svg" width="52" height="52" alt="Chakra UI" style="margin: 0 14px;" /></a>
+  <a href="https://tailwindcss.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tailwindcss/default.svg" width="52" height="52" alt="Tailwind CSS" style="margin: 0 14px;" /></a>
   <a href="https://reactrouter.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/react-router/default.svg" width="52" height="52" alt="React Router" style="margin: 0 14px;" /></a>
   <a href="https://vitejs.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/vite/default.svg" width="52" height="52" alt="Vite" style="margin: 0 14px;" /></a>
 </p>
